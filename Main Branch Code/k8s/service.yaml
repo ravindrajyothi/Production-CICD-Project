@@ -1,11 +1,11 @@
 apiVersion: v1
 kind: Service
 metadata:
-  name: movie-app-service
+  name: cine-app-service
 spec:
   type: LoadBalancer
   selector:
-    app: movie-app
+    app: cine-app
   ports:
-    - port: 80
-      targetPort: 5000
+  - port: 80
+    targetPort: 5000
